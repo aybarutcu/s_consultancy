@@ -228,6 +228,10 @@ export default async function Home({
               <span className="h-3 w-3 rounded-full bg-shu" />
               {t.contact.location}
             </p>
+            {/* hero already shows this map on mobile, so only from md up */}
+            <div className="mt-10 hidden max-w-[22rem] md:block">
+              <HeroCountries from={t.hero.routeFrom} to={t.hero.routeTo} />
+            </div>
           </div>
           <div className="rounded-2xl border border-gold/80 bg-white p-8 lg:col-span-7">
             <ContactForm
