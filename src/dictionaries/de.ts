@@ -145,7 +145,7 @@ export const de: Dict = {
   },
   footer: {
     disclaimer:
-      "BSHM ist eine Beratungsinitiative im Aufbau. Sie wird weder als eingetragenes Unternehmen noch als bestätigter direkter Fördermittelempfänger dargestellt.",
+      "BSHM wird von der FeyaTech UG, Hamburg, betrieben.",
     impressum: "Impressum",
     privacy: "Datenschutz",
     rights: "Alle Rechte vorbehalten.",

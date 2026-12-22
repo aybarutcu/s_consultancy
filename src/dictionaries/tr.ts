@@ -145,7 +145,7 @@ export const tr: Dict = {
   },
   footer: {
     disclaimer:
-      "BSHM, kuruluş aşamasında bir danışmanlık girişimidir. Tescilli bir tüzel kişi veya onaylanmış doğrudan hibe yararlanıcısı olarak sunulmamaktadır.",
+      "BSHM, Hamburg merkezli FeyaTech UG tarafından işletilir.",
     impressum: "Yasal bildirim (Impressum)",
     privacy: "Gizlilik politikası",
     rights: "Tüm hakları saklıdır.",

@@ -143,7 +143,7 @@ export const en = {
   },
   footer: {
     disclaimer:
-      "BSHM is a consultancy initiative in development. It is not presented as an incorporated entity or a confirmed direct grant beneficiary.",
+      "BSHM is operated by FeyaTech UG, Hamburg.",
     impressum: "Legal notice",
     privacy: "Privacy policy",
     rights: "All rights reserved.",

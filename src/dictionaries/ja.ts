@@ -145,7 +145,7 @@ export const ja: Dict = {
   },
   footer: {
     disclaimer:
-      "BSHMは現在、事業立ち上げ準備中のコンサルティング・イニシアチブです。法人として設立済みであること、または助成金の直接受益者として確定していることを示すものではありません。",
+      "BSHMは、ハンブルクのFeyaTech UG（が運営しています。",
     impressum: "法的表示（Impressum）",
     privacy: "プライバシーポリシー",
     rights: "無断転載を禁じます。",
