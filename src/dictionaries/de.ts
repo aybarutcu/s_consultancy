@@ -4,7 +4,7 @@ export const de: Dict = {
   meta: {
     title: "BSHM — EU–Japan Strategic Advisory",
     description:
-      "Hamburger Beratung, die japanische Organisationen mit europäischen Partnern für gemeinsame F&E, Technologiepartnerschaften und Digital Engineering zusammenbringt.",
+      "Hamburger Beratung, die japanische Organisationen mit europäischen Partnern für gemeinsame F&E, Technologiepartnerschaften und digitale Transformation zusammenbringt.",
   },
   nav: {
     services: "Leistungen",
@@ -19,7 +19,7 @@ export const de: Dict = {
     eyebrow: "EU–JAPAN STRATEGIC ADVISORY",
     title: "Japan und Europa verbinden",
     subtitle:
-      "Eine Hamburger Beratung, die japanische Organisationen dabei unterstützt, europäische Partner zu finden, gemeinsame F&E zu strukturieren und mit solidem Engineering und Datenfundament umzusetzen.",
+      "Eine Hamburger Beratung, die japanische Organisationen dabei unterstützt, europäische Partner zu finden, gemeinsame F&E zu strukturieren und mit solidem Projektmanagement und digitaler Expertise umzusetzen.",
     ctaPrimary: "Gespräch anfragen",
     ctaSecondary: "Capability Statement (PDF, EN)",
     status: "Beratungsinitiative im Aufbau",
@@ -28,7 +28,7 @@ export const de: Dict = {
   },
   proposition: {
     label: "Unser Angebot",
-    body: "BSHM verbindet industrielle Forschung und Entwicklung, grenzüberschreitende Technologiepartnerschaften und Data Engineering für Unternehmen. Unser geplantes Gründungsteam bringt komplementäre Erfahrung aus Japan und Europa mit und begleitet Organisationen von den ersten technischen Gesprächen bis zur gemeinsamen Forschung und digitalen Umsetzung.",
+    body: "BSHM verbindet industrielle Forschung und Entwicklung, grenzüberschreitende Technologiepartnerschaften und digitale Transformation. Unser geplantes Gründungsteam bringt komplementäre Erfahrung aus Japan und Europa mit und begleitet Organisationen von den ersten technischen Gesprächen bis zur gemeinsamen Forschung und digitalen Umsetzung.",
   },
   services: {
     label: "Leistungen",
@@ -48,9 +48,9 @@ export const de: Dict = {
       },
       {
         no: "03",
-        title: "Data & Digital Engineering",
-        body: "Datenarchitektur, ETL/ELT, Cloud-Migration, skalierbare Ingestion-Frameworks, Streaming-Integration, Datenvalidierung und Plattform-Automatisierung — von der Forschungsdateninfrastruktur bis zu experimentellen Datenpipelines.",
-        tags: ["Datenarchitektur", "Cloud-Migration", "Datenpipelines"],
+        title: "Digitale Transformation",
+        body: "Praktische Unterstützung bei der Digitalisierung von Forschungs- und Engineering-Organisationen: Bedarfsanalyse, Auswahl und Koordination von Technologiepartnern, Projekt- und Programmmanagement sowie die Einführung digitaler Lösungen im Arbeitsalltag.",
+        tags: ["Digitalstrategie", "Projektmanagement", "Technologiepartner"],
       },
     ],
   },
@@ -72,8 +72,8 @@ export const de: Dict = {
         body: "Projektkonzept, Arbeitspakete, Verantwortlichkeiten, Meilensteine und Validierungsziele entwickeln. Konsortialkoordination und Antragsvorbereitung mit förderfähigen Partnern unterstützen.",
       },
       {
-        title: "Engineering und digitale Umsetzung ermöglichen",
-        body: "Je nach Projektumfang Beiträge zu Systemmodellierung, Simulation, Datenerfassung, Management von Versuchsdaten, Cloud-Infrastruktur und Integrationsplanung.",
+        title: "Umsetzung koordinieren",
+        body: "Je nach Projektumfang Unterstützung bei Projektmanagement, technischer Koordination und digitalen Werkzeugen, damit Partner, Meilensteine und Ergebnisse aufeinander abgestimmt bleiben.",
       },
       {
         title: "Kommerzialisierung unterstützen",
@@ -84,7 +84,7 @@ export const de: Dict = {
   example: {
     label: "Beispielanwendung",
     title: "Fortschrittliche Energiematerialien",
-    body: "Für neuartige Wasserstoff- und Brennstoffzellenmaterialien könnte BSHM helfen, unabhängige Testpartner zu finden, Prüfanforderungen abzustimmen, Modellierung auf Systemebene zu unterstützen und Datenworkflows für Versuchsergebnisse zu entwerfen.",
+    body: "Für neuartige Wasserstoff- und Brennstoffzellenmaterialien könnte BSHM helfen, unabhängige Testpartner zu finden, Prüfanforderungen abzustimmen, Modellierung auf Systemebene zu unterstützen und digitale Workflows zur Dokumentation und zum Austausch von Ergebnissen einzurichten.",
     note: "Dies sind vorgeschlagene Leistungen — keine Aussage über abgeschlossene Materialvalidierungen oder bestehende Partnerzusagen.",
   },
   engagement: {
@@ -117,12 +117,14 @@ export const de: Dict = {
         name: "Dr. Ibrahim Sefik",
         role: "Designierter Gründungspartner — Technologie- & Strategieberatung",
         bio: "Elektroingenieur und promovierter Forscher mit akademischer und industrieller Erfahrung in Japan, Deutschland und der Türkei. Master und Promotion in Elektrotechnik und Informatik an der Universität Kumamoto (MEXT-Stipendium); Bachelor an der Ege-Universität.",
+        linkedin: "https://www.linkedin.com/in/ibrahimsefik/",
       },
       {
         initials: "AB",
         name: "Ahmet Yavuz Barutcu",
-        role: "Designierter Gründungspartner — Data & Digital Engineering",
-        bio: "Senior Data Engineer und Berater mit über 15 Jahren Erfahrung in Enterprise Data Warehousing, Datenintegration und Cloud-Migration in Banken, Telekommunikation und Automobilindustrie. Master, Universität Sakarya; Bachelor, Technische Universität Yildiz.",
+        role: "Designierter Gründungspartner — Digitale Transformation",
+        bio: "Senior Berater mit über 15 Jahren Erfahrung in Enterprise-IT- und Datenprojekten, von der Datenintegration bis zur Cloud-Migration, in Banken, Telekommunikation und Automobilindustrie. Master, Universität Sakarya; Bachelor, Technische Universität Yildiz.",
+        linkedin: "https://www.linkedin.com/in/yavuzbarutcu/",
       },
     ],
   },

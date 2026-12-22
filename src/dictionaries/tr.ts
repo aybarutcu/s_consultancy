@@ -4,7 +4,7 @@ export const tr: Dict = {
   meta: {
     title: "BSHM — AB–Japonya Stratejik Danışmanlık",
     description:
-      "Japon kuruluşlarını Avrupalı ortaklarla buluşturan; ortak Ar-Ge, teknoloji ortaklıkları ve dijital mühendislik alanında Hamburg merkezli danışmanlık.",
+      "Japon kuruluşlarını Avrupalı ortaklarla buluşturan; ortak Ar-Ge, teknoloji ortaklıkları ve dijital dönüşüm alanında Hamburg merkezli danışmanlık.",
   },
   nav: {
     services: "Hizmetler",
@@ -19,7 +19,7 @@ export const tr: Dict = {
     eyebrow: "AB–JAPONYA STRATEJİK DANIŞMANLIK",
     title: "Japonya ile Avrupa'yı buluşturuyoruz",
     subtitle:
-      "Japon kuruluşların Avrupalı ortaklar bulmasına, ortak Ar-Ge'yi yapılandırmasına ve sağlam mühendislik ile veri altyapısıyla hayata geçirmesine yardımcı olan Hamburg merkezli bir danışmanlık.",
+      "Japon kuruluşların Avrupalı ortaklar bulmasına, ortak Ar-Ge'yi yapılandırmasına ve sağlam proje yönetimi ve dijital uzmanlıkla hayata geçirmesine yardımcı olan Hamburg merkezli bir danışmanlık.",
     ctaPrimary: "Görüşme talep edin",
     ctaSecondary: "Yetkinlik belgesi (PDF, EN)",
     status: "Kuruluş aşamasında bir danışmanlık girişimi",
@@ -28,7 +28,7 @@ export const tr: Dict = {
   },
   proposition: {
     label: "Önerimiz",
-    body: "BSHM; sanayi Ar-Ge'sini, sınır ötesi teknoloji ortaklıklarını ve kurumsal veri mühendisliğini bir araya getirir. Japonya ve Avrupa'da tamamlayıcı deneyime sahip kurucu ekibimiz, kuruluşlara ilk teknik görüşmelerden ortak araştırmaya ve dijital uygulamaya kadar destek olur.",
+    body: "BSHM; sanayi Ar-Ge'sini, sınır ötesi teknoloji ortaklıklarını ve dijital dönüşümü bir araya getirir. Japonya ve Avrupa'da tamamlayıcı deneyime sahip kurucu ekibimiz, kuruluşlara ilk teknik görüşmelerden ortak araştırmaya ve dijital uygulamaya kadar destek olur.",
   },
   services: {
     label: "Hizmetler",
@@ -48,9 +48,9 @@ export const tr: Dict = {
       },
       {
         no: "03",
-        title: "Veri ve Dijital Mühendislik",
-        body: "Veri mimarisi, ETL/ELT, bulut göçü, ölçeklenebilir veri alım altyapıları, akış entegrasyonu, veri doğrulama ve platform otomasyonu — araştırma veri altyapısından deneysel veri hatlarına kadar.",
-        tags: ["Veri mimarisi", "Bulut göçü", "Veri hatları"],
+        title: "Dijital Dönüşüm",
+        body: "Araştırma ve mühendislik kuruluşlarının dijitalleşmesi için pratik destek: dijital ihtiyaç analizi, teknoloji ortaklarının seçimi ve koordinasyonu, proje ve program yönetimi ve dijital çözümlerin günlük işleyişe yerleştirilmesi.",
+        tags: ["Dijital strateji", "Proje yönetimi", "Teknoloji ortakları"],
       },
     ],
   },
@@ -72,8 +72,8 @@ export const tr: Dict = {
         body: "Proje konsepti, iş paketleri, sorumluluklar, kilometre taşları ve doğrulama hedefleri geliştirilir. Uygun ortaklarla konsorsiyum koordinasyonu ve başvuru hazırlığı desteklenir.",
       },
       {
-        title: "Mühendislik ve dijital uygulamayı sağlama",
-        body: "Proje kapsamına göre sistem modelleme, simülasyon, veri alımı, deneysel veri yönetimi, bulut altyapısı ve entegrasyon planlamasına katkı sağlanır.",
+        title: "Uygulamayı koordine etme",
+        body: "Proje kapsamına göre proje yönetimi, teknik koordinasyon ve dijital araçlarda destek verilir; ortaklar, kilometre taşları ve çıktılar uyumlu tutulur.",
       },
       {
         title: "Ticarileştirmeyi destekleme",
@@ -84,7 +84,7 @@ export const tr: Dict = {
   example: {
     label: "Örnek uygulama",
     title: "İleri enerji malzemeleri",
-    body: "Gelişmekte olan hidrojen ve yakıt hücresi malzemeleri için BSHM; bağımsız test ortaklarının belirlenmesine, değerlendirme gereksinimlerinin koordinasyonuna, sistem düzeyinde modellemeye ve deney sonuçları için veri iş akışlarının tasarlanmasına yardımcı olabilir.",
+    body: "Gelişmekte olan hidrojen ve yakıt hücresi malzemeleri için BSHM; bağımsız test ortaklarının belirlenmesine, değerlendirme gereksinimlerinin koordinasyonuna, sistem düzeyinde modellemeye ve sonuçların belgelenmesi ve paylaşılması için dijital iş akışlarının kurulmasına yardımcı olabilir.",
     note: "Bunlar önerilen yetkinliklerdir; tamamlanmış bir malzeme doğrulaması veya mevcut ortak taahhütleri anlamına gelmez.",
   },
   engagement: {
@@ -117,12 +117,14 @@ export const tr: Dict = {
         name: "Dr. Ibrahim Sefik",
         role: "Kurucu Ortak Adayı — Teknoloji ve Stratejik Danışmanlık",
         bio: "Japonya, Almanya ve Türkiye'de akademik ve endüstriyel deneyime sahip elektrik mühendisi ve doktoralı araştırmacı. Kumamoto Üniversitesi'nde Elektrik Mühendisliği ve Bilgisayar Bilimleri alanında yüksek lisans ve doktora (MEXT bursu); Ege Üniversitesi'nde lisans.",
+        linkedin: "https://www.linkedin.com/in/ibrahimsefik/",
       },
       {
         initials: "AB",
         name: "Ahmet Yavuz Barutcu",
-        role: "Kurucu Ortak Adayı — Veri ve Dijital Mühendislik",
-        bio: "Bankacılık, telekomünikasyon ve otomotiv sektörlerinde kurumsal veri ambarı, veri entegrasyonu ve bulut göçü alanlarında 15 yılı aşkın deneyime sahip kıdemli veri mühendisi ve danışman. Sakarya Üniversitesi'nde yüksek lisans; Yıldız Teknik Üniversitesi'nde lisans.",
+        role: "Kurucu Ortak Adayı — Dijital Dönüşüm",
+        bio: "Bankacılık, telekomünikasyon ve otomotiv sektörlerinde, veri entegrasyonundan bulut göçüne kadar kurumsal BT ve veri projelerinde 15 yılı aşkın deneyime sahip kıdemli danışman. Sakarya Üniversitesi'nde yüksek lisans; Yıldız Teknik Üniversitesi'nde lisans.",
+        linkedin: "https://www.linkedin.com/in/yavuzbarutcu/",
       },
     ],
   },

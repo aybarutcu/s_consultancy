@@ -2,7 +2,7 @@ export const en = {
   meta: {
     title: "BSHM — EU–Japan Strategic Advisory",
     description:
-      "Hamburg-based advisory connecting Japanese organisations with European partners for collaborative R&D, technology partnerships and digital engineering.",
+      "Hamburg-based advisory connecting Japanese organisations with European partners for collaborative R&D, technology partnerships and digital transformation.",
   },
   nav: {
     services: "Services",
@@ -17,7 +17,7 @@ export const en = {
     eyebrow: "EU–JAPAN STRATEGIC ADVISORY",
     title: "Connecting Japan and Europe",
     subtitle:
-      "A Hamburg-based advisory helping Japanese organisations find European partners, structure collaborative R&D and deliver it with solid engineering and data foundations.",
+      "A Hamburg-based advisory helping Japanese organisations find European partners, structure collaborative R&D and deliver it with solid project management and digital expertise.",
     ctaPrimary: "Request a conversation",
     ctaSecondary: "Capability statement (PDF, EN)",
     status: "A consultancy initiative in development",
@@ -26,7 +26,7 @@ export const en = {
   },
   proposition: {
     label: "Our proposition",
-    body: "BSHM combines industrial research and development, cross-border technology partnerships and enterprise data engineering. Our proposed founding team brings complementary experience in Japan and Europe, supporting organisations from first technical discussions to collaborative research and digital implementation.",
+    body: "BSHM combines industrial research and development, cross-border technology partnerships and digital transformation. Our proposed founding team brings complementary experience in Japan and Europe, supporting organisations from first technical discussions to collaborative research and digital implementation.",
   },
   services: {
     label: "Services",
@@ -46,9 +46,9 @@ export const en = {
       },
       {
         no: "03",
-        title: "Data & Digital Engineering",
-        body: "Data architecture, ETL/ELT, cloud migration, scalable ingestion frameworks, streaming integration, data validation and platform automation — from research data infrastructure to experimental data pipelines.",
-        tags: ["Data architecture", "Cloud migration", "Data pipelines"],
+        title: "Digital Transformation",
+        body: "Practical support for digitalising research and engineering organisations: assessing digital needs, selecting and coordinating technology partners, project and programme management, and bringing digital solutions into everyday operations.",
+        tags: ["Digital strategy", "Project management", "Technology partners"],
       },
     ],
   },
@@ -70,8 +70,8 @@ export const en = {
         body: "Develop the project concept, work packages, responsibilities, milestones and validation objectives. Support consortium coordination and proposal preparation with eligible partners.",
       },
       {
-        title: "Enable engineering and digital delivery",
-        body: "Contribute system modelling, simulation, data ingestion, experimental data management, cloud infrastructure and integration planning as the project scope requires.",
+        title: "Coordinate delivery",
+        body: "Support project management, technical coordination and digital tools as the project scope requires, keeping partners, milestones and deliverables aligned.",
       },
       {
         title: "Support commercialisation",
@@ -82,7 +82,7 @@ export const en = {
   example: {
     label: "Illustrative application",
     title: "Advanced energy materials",
-    body: "For emerging hydrogen and fuel-cell materials, BSHM could help identify independent testing partners, coordinate evaluation requirements, support system-level modelling and design data workflows for experimental results.",
+    body: "For emerging hydrogen and fuel-cell materials, BSHM could help identify independent testing partners, coordinate evaluation requirements, support system-level modelling and set up digital workflows for documenting and sharing results.",
     note: "These are proposed capabilities, not claims of completed materials validation or existing partner commitments.",
   },
   engagement: {
@@ -115,12 +115,14 @@ export const en = {
         name: "Dr. Ibrahim Sefik",
         role: "Proposed Founding Partner — Technology & Strategic Advisory",
         bio: "Electrical engineer and PhD researcher with academic and industrial experience across Japan, Germany and Türkiye. MSc and PhD in Electrical Engineering and Computer Science, Kumamoto University (MEXT scholarship); BSc, Ege University.",
+        linkedin: "https://www.linkedin.com/in/ibrahimsefik/",
       },
       {
         initials: "AB",
         name: "Ahmet Yavuz Barutcu",
-        role: "Proposed Founding Partner — Data & Digital Engineering",
-        bio: "Senior data engineer and consultant with 15+ years of experience in enterprise data warehousing, data integration and cloud migration across banking, telecommunications and automotive. MSc, Sakarya University; BSc, Yildiz Technical University.",
+        role: "Proposed Founding Partner — Digital Transformation",
+        bio: "Senior consultant with 15+ years of experience in enterprise IT and data projects, from data integration to cloud migration, across banking, telecommunications and automotive. MSc, Sakarya University; BSc, Yildiz Technical University.",
+        linkedin: "https://www.linkedin.com/in/yavuzbarutcu/",
       },
     ],
   },
