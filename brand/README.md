@@ -1,33 +1,32 @@
-# SEFIK — brand foundation (v0.1, derived from the Capability Statement PDF)
+# BSHM — brand foundation (v0.2)
 
-Single source of truth for the website is `src/app/globals.css` (`@theme`). This folder mirrors it for use in
-documents, slides, e-mail signatures and print. If you change a value, change it in both places.
+Single source of truth for the website's design tokens is `src/app/globals.css` (`@theme`).
+This folder mirrors them for documents, slides, e-mail signatures and print.
 
-## Idea
-Calm, trustworthy, precise — Japanese restraint meets German engineering. Mostly navy on warm paper;
-the vermilion sun is a single deliberate accent, never a fill colour for large areas.
+> Renamed from the working title "SEFIK" to **BSHM** (Dec 2026). The capability statement was re-issued as `public/downloads/BSHM_Corporate_Capability_Statement.pdf`
+> (source: `docs/services/BSHM_Corporate_Capability_Statement.html`, printed with headless Chrome).
 
-## Colours — see `colors.json`
-| Role | Hex |
-|---|---|
-| Navy (text, logo arc) | `#16283E` |
-| Shu / vermilion (accent) | `#A53A33` |
-| Gold (hairlines) | `#D9C7A3` |
-| Paper (background) | `#FAF7F2` |
-| Paper deep | `#F1ECE2` |
-| Mute (body text) | `#5B6573` |
+## Logo — `logo/`
+- `bshm-logo.svg` — full logo: symbol + wordmark (source: `BSHM-vectors/BSHM-01.svg`).
+- `bshm-mark.svg` — symbol only (avatars, favicon: also served as `src/app/icon.svg`).
+- Logo colours: Midnight Navy `#071D4E`, Vermilion Red `#E6321C`.
+- `BSHM-vectors/` and `BSHM-vectors.zip` are the originals as delivered.
+- Website component: `src/components/Logo.tsx` (inline SVG; keep in sync with the files above).
+
+## Corporate colour palette — see `colors.json`
+Primary (from the corporate palette sheet):
+- **Midnight Navy** `#071D4E` — trust, expertise and stability
+- **Vermilion Red** `#E6321C` — energy, innovation and ambition
+- **Pure White** `#FFFFFF` — clarity and simplicity
+
+Supporting tones used by the website (derived from navy/red, defined in `src/app/globals.css`):
+`#2B3F6E` navy-soft, `#C42A15` red-deep (use for small red text — white on `#E6321C` is only ≈4.1:1),
+`#D6DBE6` hairlines, `#F1F3F8` tint, `#55607A` body-copy grey.
 
 ## Typography
 - **Lato** (Latin, Latin-Extended for Turkish) — headings 900, body 400/700.
 - **Noto Sans JP** for Japanese. Japanese text: no italics, line-height ≈ 1.9, strict line breaking.
-- Wordmark: "SEFIK", Lato Bold, letter-spacing ≈ 0.42em.
 
-## Logo
-- `logo/sefik-mark.svg` — sun disc over horizon arc.
-- `logo/sefik-monogram.svg` — round monogram for avatars / favicon use.
-- Clear space = height of the sun disc on all sides. Minimum mark width 24 px.
-- Don't recolour the sun, don't put the mark on red, don't stretch.
-
-## Open (future identity work)
-- Final logo/wordmark and domain; katakana rendering of the name (セフィク?) to be checked with a native speaker.
+## Open
+- Katakana rendering of the name (ビーエスエイチエム?) to be confirmed with a native speaker.
 - Photography / illustration style, slide and letterhead templates.

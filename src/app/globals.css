@@ -1,18 +1,18 @@
 @import "tailwindcss";
 
 /* ------------------------------------------------------------------
-   SEFIK design tokens — single source of truth.
+   BSHM design tokens — single source of truth.
    Mirrored in /brand/colors.json and /brand/README.md
    ------------------------------------------------------------------ */
 @theme {
-  --color-navy: #16283e;
-  --color-navy-soft: #2a3f58;
-  --color-shu: #a53a33; /* vermilion / hinomaru red */
-  --color-shu-deep: #8b2e28;
-  --color-gold: #d9c7a3; /* hairline accent */
-  --color-paper: #faf7f2;
-  --color-paper-deep: #f1ece2;
-  --color-mute: #5b6573;
+  --color-navy: #071d4e;
+  --color-navy-soft: #2b3f6e;
+  --color-shu: #e6321c; /* vermilion / hinomaru red */
+  --color-shu-deep: #c42a15;
+  --color-line: #d6dbe6; /* hairline / borders */
+  --color-paper: #ffffff;
+  --color-paper-deep: #f1f3f8;
+  --color-mute: #55607a;
 
   --max-width-page: 72rem;
 }

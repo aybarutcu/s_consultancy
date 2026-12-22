@@ -1,32 +1,31 @@
+/** BSHM symbol only (viewBox 128×175). */
 export function LogoMark({ className = "h-9 w-auto" }: { className?: string }) {
   return (
     <svg
-      viewBox="0 0 64 40"
+      viewBox="0 0 128 175"
       className={className}
       role="img"
-      aria-label="SEFIK"
+      aria-label="BSHM"
       xmlns="http://www.w3.org/2000/svg"
     >
-      <circle cx="32" cy="17" r="14" fill="#A53A33" />
-      <path
-        d="M3 37 Q32 12 61 37"
-        fill="none"
-        stroke="#16283E"
-        strokeWidth="3"
-        strokeLinecap="round"
-      />
+      <path fill="#071D4E" fillRule="evenodd" d="M0 92V58Q0 49 9 45L128 0V37L36 73Q34 74 34 77V109L4 97Q0 96 0 92Z"/><path fill="#E6321C" fillRule="evenodd" d="M0 138L84 105V65L122 80Q128 82 128 89V113Q128 120 121 123L0 175Z"/>
     </svg>
   );
 }
 
-export function Logo({ className = "" }: { className?: string }) {
+/** Full BSHM logo: symbol + wordmark. Source of truth: brand/logo/bshm-logo.svg */
+export function Logo({ className = "h-9 w-auto" }: { className?: string }) {
   return (
-    <span className={`inline-flex items-center gap-3 ${className}`}>
-      <LogoMark />
-      <span className="text-[1.35rem] font-bold tracking-[0.42em] text-navy">
-        SEFIK
-      </span>
-    </span>
+    <svg
+      viewBox="-12 -10 552 195"
+      className={className}
+      role="img"
+      aria-label="BSHM"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <g><path fill="#071D4E" fillRule="evenodd" d="M0 92V58Q0 49 9 45L128 0V37L36 73Q34 74 34 77V109L4 97Q0 96 0 92Z"/><path fill="#E6321C" fillRule="evenodd" d="M0 138L84 105V65L122 80Q128 82 128 89V113Q128 120 121 123L0 175Z"/></g>
+      <g transform="translate(163 41)"><path fill="#071D4E" fillRule="evenodd" d="M0 0H43C85 0 89 32 67 44C96 54 88 92 48 92H0Z M25 19V35H42C57 35 57 19 42 19Z M25 54V73H45C62 73 62 54 45 54Z"/><path fill="#071D4E" fillRule="evenodd" d="M165 11L152 28C140 18 119 16 119 24C119 35 169 29 169 62C169 98 118 104 89 77L103 60C117 73 142 78 142 68C142 57 93 62 93 30C93 -2 137 -12 165 11Z"/><path fill="#071D4E" fillRule="evenodd" d="M178 0H203V92H178Z M231 0H256V92H231Z"/><path fill="#071D4E" fillRule="evenodd" d="M202 35H232V57H202Z"/><path fill="#071D4E" fillRule="evenodd" d="M265 92V0H290L315 40L340 0H365V92H339V41L315 78L291 41V92Z"/></g>
+    </svg>
   );
 }
 

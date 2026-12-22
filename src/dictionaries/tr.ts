@@ -2,7 +2,7 @@ import type { Dict } from "./en";
 
 export const tr: Dict = {
   meta: {
-    title: "SEFIK — AB–Japonya Stratejik Danışmanlık",
+    title: "BSHM — AB–Japonya Stratejik Danışmanlık",
     description:
       "Japon kuruluşlarını Avrupalı ortaklarla buluşturan; ortak Ar-Ge, teknoloji ortaklıkları ve dijital mühendislik alanında Hamburg merkezli danışmanlık.",
   },
@@ -28,7 +28,7 @@ export const tr: Dict = {
   },
   proposition: {
     label: "Önerimiz",
-    body: "SEFIK; sanayi Ar-Ge'sini, sınır ötesi teknoloji ortaklıklarını ve kurumsal veri mühendisliğini bir araya getirir. Japonya ve Avrupa'da tamamlayıcı deneyime sahip kurucu ekibimiz, kuruluşlara ilk teknik görüşmelerden ortak araştırmaya ve dijital uygulamaya kadar destek olur.",
+    body: "BSHM; sanayi Ar-Ge'sini, sınır ötesi teknoloji ortaklıklarını ve kurumsal veri mühendisliğini bir araya getirir. Japonya ve Avrupa'da tamamlayıcı deneyime sahip kurucu ekibimiz, kuruluşlara ilk teknik görüşmelerden ortak araştırmaya ve dijital uygulamaya kadar destek olur.",
   },
   services: {
     label: "Hizmetler",
@@ -84,7 +84,7 @@ export const tr: Dict = {
   example: {
     label: "Örnek uygulama",
     title: "İleri enerji malzemeleri",
-    body: "Gelişmekte olan hidrojen ve yakıt hücresi malzemeleri için SEFIK; bağımsız test ortaklarının belirlenmesine, değerlendirme gereksinimlerinin koordinasyonuna, sistem düzeyinde modellemeye ve deney sonuçları için veri iş akışlarının tasarlanmasına yardımcı olabilir.",
+    body: "Gelişmekte olan hidrojen ve yakıt hücresi malzemeleri için BSHM; bağımsız test ortaklarının belirlenmesine, değerlendirme gereksinimlerinin koordinasyonuna, sistem düzeyinde modellemeye ve deney sonuçları için veri iş akışlarının tasarlanmasına yardımcı olabilir.",
     note: "Bunlar önerilen yetkinliklerdir; tamamlanmış bir malzeme doğrulaması veya mevcut ortak taahhütleri anlamına gelmez.",
   },
   engagement: {
@@ -111,35 +111,20 @@ export const tr: Dict = {
     label: "Ekip",
     title: "Kurucu ekibimiz",
     subtitle: "Mühendislik, araştırma ve dijital alanlarda tamamlayıcı yetkinlikler.",
-    languagesLabel: "Diller",
     members: [
       {
         initials: "IS",
         name: "Dr. Ibrahim Sefik",
         role: "Kurucu Ortak Adayı — Teknoloji ve Stratejik Danışmanlık",
         bio: "Japonya, Almanya ve Türkiye'de akademik ve endüstriyel deneyime sahip elektrik mühendisi ve doktoralı araştırmacı. Kumamoto Üniversitesi'nde Elektrik Mühendisliği ve Bilgisayar Bilimleri alanında yüksek lisans ve doktora (MEXT bursu); Ege Üniversitesi'nde lisans.",
-        experience: [
-          { org: "ASPINA GmbH", role: "Teknik Müdür / Mühendis", period: "2025–2026" },
-          { org: "Capgemini Engineering", role: "Advanced Consultant", period: "2022–2025" },
-          { org: "Helmut Schmidt Üniversitesi", role: "Doktora sonrası araştırmacı", period: "2021–2022" },
-          { org: "TÜBİTAK", role: "Kıdemli Araştırmacı, Enerji Sistemleri ve E-Mobilite", period: "2012–2014" },
-        ],
-        languages: "Türkçe (ana dil) · İngilizce (C2) · Japonca (akıcı) · Almanca (iş düzeyi)",
       },
       {
         initials: "AB",
         name: "Ahmet Yavuz Barutcu",
         role: "Kurucu Ortak Adayı — Veri ve Dijital Mühendislik",
         bio: "Bankacılık, telekomünikasyon ve otomotiv sektörlerinde kurumsal veri ambarı, veri entegrasyonu ve bulut göçü alanlarında 15 yılı aşkın deneyime sahip kıdemli veri mühendisi ve danışman. Sakarya Üniversitesi'nde yüksek lisans; Yıldız Teknik Üniversitesi'nde lisans.",
-        experience: [
-          { org: "23 DATA", role: "Kıdemli Veri Mühendisi", period: "2025–günümüz" },
-          { org: "REPLY", role: "Kıdemli Danışman / Kıdemli Veri Mühendisi", period: "2018–2025" },
-          { org: "Majestech, TTNET, Turkcell", role: "Veri mühendisliği", period: "2009–2018" },
-        ],
-        languages: "Türkçe (ana dil) · İngilizce (iş hayatında akıcı) · Almanca (B2)",
       },
     ],
-    note: "Belirtilen mesleki deneyim, önceki veya mevcut işverenlerdeki çalışmaları ifade eder; SEFIK müşteri projeleri değildir.",
   },
   contact: {
     label: "İletişim",
@@ -160,31 +145,30 @@ export const tr: Dict = {
   },
   footer: {
     disclaimer:
-      "SEFIK, kuruluş aşamasında bir danışmanlık girişimidir. Tescilli bir tüzel kişi veya onaylanmış doğrudan hibe yararlanıcısı olarak sunulmamaktadır.",
+      "BSHM, kuruluş aşamasında bir danışmanlık girişimidir. Tescilli bir tüzel kişi veya onaylanmış doğrudan hibe yararlanıcısı olarak sunulmamaktadır.",
     impressum: "Yasal bildirim (Impressum)",
     privacy: "Gizlilik politikası",
     rights: "Tüm hakları saklıdır.",
     back: "Başa dön",
   },
   legal: {
-    templateNotice:
-      "ŞABLON — [köşeli parantez] içindeki alanlar yayına almadan önce doldurulmalı ve metin bir hukuk uzmanınca gözden geçirilmelidir.",
     impressum: {
       title: "Yasal bildirim (Impressum)",
       blocks: [
-        { h: "Sağlayıcı (DDG § 5)", p: "[Şirket adı / ad soyad]\n[Cadde ve numara]\n[Posta kodu] Hamburg, Almanya" },
-        { h: "İletişim", p: "E-posta: [info@alan-adiniz]\nTelefon: [+49 …]" },
-        { h: "Sicil bilgisi", p: "[Ticaret sicili, sicil numarası — varsa]\n[KDV numarası (UStG § 27a) — varsa]" },
-        { h: "İçerikten sorumlu (MStV § 18 md. 2)", p: "[Ad, adres]" },
+        { h: "Sağlayıcı (DDG § 5)", p: "FeyaTech UG (haftungsbeschränkt)\nPestalozzistraße 25\n22305 Hamburg, Almanya" },
+        { h: "İletişim", p: "E-posta: info@bshm.eu" },
+        { h: "Temsilci", p: "Feyza Barutcu (Geschäftsführerin / Genel Müdür)" },
+        { h: "Sicil bilgisi", p: "Ticaret sicili: Amtsgericht Hamburg, HRB 186207" },
+        { h: "İçerikten sorumlu (MStV § 18 md. 2)", p: "Feyza Barutcu\nPestalozzistraße 25, 22305 Hamburg, Almanya" },
       ],
     },
     privacy: {
       title: "Gizlilik politikası",
       blocks: [
-        { h: "1. Veri sorumlusu", p: "[Şirket adı / ad soyad], [adres], [e-posta]." },
+        { h: "1. Veri sorumlusu", p: "FeyaTech UG (haftungsbeschränkt), Pestalozzistraße 25, 22305 Hamburg, Almanya. Temsilci: Feyza Barutcu (Geschäftsführerin). E-posta: info@bshm.eu." },
         { h: "2. Barındırma", p: "Bu web sitesi Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, ABD) tarafından barındırılmaktadır. Sitenin sunulması ve güvenliği için sunucu günlük verileri (IP adresi, zaman, istenen sayfa) geçici olarak işlenir (GDPR md. 6/1-f). ABD'ye aktarımlar AB–ABD Veri Gizliliği Çerçevesi ve/veya standart sözleşme maddelerine dayanır." },
         { h: "3. İletişim formu", p: "Bize mesaj gönderdiğinizde ad, kuruluş, e-posta adresi ve mesajınız yalnızca talebinizi yanıtlamak için kullanılır (GDPR md. 6/1-b ve f) ve hizmet sağlayıcımız Resend aracılığıyla e-posta ile bize iletilir. Yasal saklama yükümlülüğü yoksa veriler talep sonuçlandığında silinir." },
-        { h: "4. Çerezler ve izleme", p: "Bu web sitesi izleme veya reklam amaçlı çerez kullanmaz ve analiz araçları içermez. [Değişirse güncelleyin.]" },
+        { h: "4. Çerezler ve izleme", p: "Bu web sitesi izleme veya reklam amaçlı çerez kullanmaz ve analiz araçları içermez." },
         { h: "5. Haklarınız", p: "GDPR kapsamında erişim, düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği ve itiraz haklarına ve verdiğiniz rızayı her zaman geri çekme hakkına sahipsiniz." },
         { h: "6. Denetim otoritesi", p: "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg, Almanya." },
       ],

@@ -1,6 +1,6 @@
 export const en = {
   meta: {
-    title: "SEFIK — EU–Japan Strategic Advisory",
+    title: "BSHM — EU–Japan Strategic Advisory",
     description:
       "Hamburg-based advisory connecting Japanese organisations with European partners for collaborative R&D, technology partnerships and digital engineering.",
   },
@@ -26,7 +26,7 @@ export const en = {
   },
   proposition: {
     label: "Our proposition",
-    body: "SEFIK combines industrial research and development, cross-border technology partnerships and enterprise data engineering. Our proposed founding team brings complementary experience in Japan and Europe, supporting organisations from first technical discussions to collaborative research and digital implementation.",
+    body: "BSHM combines industrial research and development, cross-border technology partnerships and enterprise data engineering. Our proposed founding team brings complementary experience in Japan and Europe, supporting organisations from first technical discussions to collaborative research and digital implementation.",
   },
   services: {
     label: "Services",
@@ -82,7 +82,7 @@ export const en = {
   example: {
     label: "Illustrative application",
     title: "Advanced energy materials",
-    body: "For emerging hydrogen and fuel-cell materials, SEFIK could help identify independent testing partners, coordinate evaluation requirements, support system-level modelling and design data workflows for experimental results.",
+    body: "For emerging hydrogen and fuel-cell materials, BSHM could help identify independent testing partners, coordinate evaluation requirements, support system-level modelling and design data workflows for experimental results.",
     note: "These are proposed capabilities, not claims of completed materials validation or existing partner commitments.",
   },
   engagement: {
@@ -109,35 +109,20 @@ export const en = {
     label: "Team",
     title: "Our founding team",
     subtitle: "Complementary engineering, research and digital capabilities.",
-    languagesLabel: "Languages",
     members: [
       {
         initials: "IS",
         name: "Dr. Ibrahim Sefik",
         role: "Proposed Founding Partner — Technology & Strategic Advisory",
         bio: "Electrical engineer and PhD researcher with academic and industrial experience across Japan, Germany and Türkiye. MSc and PhD in Electrical Engineering and Computer Science, Kumamoto University (MEXT scholarship); BSc, Ege University.",
-        experience: [
-          { org: "ASPINA GmbH", role: "Technical Manager / Engineer", period: "2025–2026" },
-          { org: "Capgemini Engineering", role: "Advanced Consultant", period: "2022–2025" },
-          { org: "Helmut Schmidt University", role: "Postdoctoral Researcher", period: "2021–2022" },
-          { org: "TÜBİTAK", role: "Senior Researcher, Energy Systems & E-Mobility", period: "2012–2014" },
-        ],
-        languages: "Turkish (native) · English (C2) · Japanese (fluent) · German (professional)",
       },
       {
         initials: "AB",
         name: "Ahmet Yavuz Barutcu",
         role: "Proposed Founding Partner — Data & Digital Engineering",
         bio: "Senior data engineer and consultant with 15+ years of experience in enterprise data warehousing, data integration and cloud migration across banking, telecommunications and automotive. MSc, Sakarya University; BSc, Yildiz Technical University.",
-        experience: [
-          { org: "23 DATA", role: "Senior Data Engineer", period: "2025–present" },
-          { org: "REPLY", role: "Senior Consultant / Senior Data Engineer", period: "2018–2025" },
-          { org: "Majestech, TTNET, Turkcell", role: "Data engineering", period: "2009–2018" },
-        ],
-        languages: "Turkish (native) · English (business fluent) · German (B2)",
       },
     ],
-    note: "Professional experience listed refers to work in previous or current employment, not SEFIK client engagements.",
   },
   contact: {
     label: "Contact",
@@ -158,31 +143,30 @@ export const en = {
   },
   footer: {
     disclaimer:
-      "SEFIK is a consultancy initiative in development. It is not presented as an incorporated entity or a confirmed direct grant beneficiary.",
+      "BSHM is a consultancy initiative in development. It is not presented as an incorporated entity or a confirmed direct grant beneficiary.",
     impressum: "Legal notice",
     privacy: "Privacy policy",
     rights: "All rights reserved.",
     back: "Back to top",
   },
   legal: {
-    templateNotice:
-      "TEMPLATE — placeholders in [brackets] must be completed and the text reviewed by a legal professional before launch.",
     impressum: {
       title: "Legal notice",
       blocks: [
-        { h: "Provider (§ 5 DDG)", p: "[Company name / full name]\n[Street and number]\n[Postcode] Hamburg, Germany" },
-        { h: "Contact", p: "E-mail: [info@your-domain]\nPhone: [+49 …]" },
-        { h: "Registration", p: "[Commercial register, register number — if applicable]\n[VAT ID (§ 27a UStG) — if applicable]" },
-        { h: "Responsible for content (§ 18 (2) MStV)", p: "[Name, address]" },
+        { h: "Provider (§ 5 DDG)", p: "FeyaTech UG (haftungsbeschränkt)\nPestalozzistraße 25\n22305 Hamburg, Germany" },
+        { h: "Contact", p: "E-mail: info@bshm.eu" },
+        { h: "Represented by", p: "Feyza Barutcu (Managing Director)" },
+        { h: "Registration", p: "Commercial register: Amtsgericht Hamburg, HRB 186207" },
+        { h: "Responsible for content (§ 18 (2) MStV)", p: "Feyza Barutcu\nPestalozzistraße 25, 22305 Hamburg, Germany" },
       ],
     },
     privacy: {
       title: "Privacy policy",
       blocks: [
-        { h: "1. Controller", p: "[Company name / full name], [address], [e-mail]." },
+        { h: "1. Controller", p: "FeyaTech UG (haftungsbeschränkt), Pestalozzistraße 25, 22305 Hamburg, Germany. Represented by Feyza Barutcu (Managing Director). E-mail: info@bshm.eu." },
         { h: "2. Hosting", p: "This website is hosted by Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, USA). Server log data (IP address, time, requested page) is processed temporarily to deliver and secure the site (Art. 6 (1)(f) GDPR). Transfers to the USA rely on the EU–US Data Privacy Framework and/or standard contractual clauses." },
         { h: "3. Contact form", p: "If you send us a message, your name, organisation, e-mail address and message are used solely to answer your enquiry (Art. 6 (1)(b) and (f) GDPR) and are sent by e-mail via our provider Resend. Data is deleted once the enquiry is concluded, unless statutory retention applies." },
-        { h: "4. Cookies and tracking", p: "This website does not use cookies for tracking or advertising and does not use analytics tools. [Update if this changes.]" },
+        { h: "4. Cookies and tracking", p: "This website does not use cookies for tracking or advertising and does not use analytics tools." },
         { h: "5. Your rights", p: "You have the right to access, rectification, erasure, restriction, data portability and objection under the GDPR, and to withdraw consent at any time." },
         { h: "6. Supervisory authority", p: "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg, Germany." },
       ],

@@ -30,7 +30,7 @@ export async function POST(request: Request) {
   }
 
   const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO;
+  const to = process.env.CONTACT_TO || "info@bshm.eu";
   const from = process.env.CONTACT_FROM;
 
   if (!apiKey || !to || !from) {
@@ -53,7 +53,7 @@ export async function POST(request: Request) {
     from,
     to: to.split(",").map((s) => s.trim()),
     replyTo: email,
-    subject: `[SEFIK web/${lang || "?"}] ${name}${company ? ` — ${company}` : ""}`,
+    subject: `[BSHM web/${lang || "?"}] ${name}${company ? ` — ${company}` : ""}`,
     text: `Name: ${name}\nOrganisation: ${company || "-"}\nE-mail: ${email}\nLanguage: ${lang}\n\n${message}`,
   });
 

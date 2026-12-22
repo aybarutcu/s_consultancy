@@ -26,5 +26,5 @@ export default async function Impressum({
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
   const t = await getDictionary(lang);
-  return <LegalPage doc={t.legal.impressum} notice={t.legal.templateNotice} />;
+  return <LegalPage doc={t.legal.impressum} />;
 }

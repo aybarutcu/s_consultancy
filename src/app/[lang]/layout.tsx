@@ -26,7 +26,7 @@ const notoJp = Noto_Sans_JP({
   preload: false,
 });
 
-export const viewport: Viewport = { themeColor: "#FAF7F2" };
+export const viewport: Viewport = { themeColor: "#FFFFFF" };
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -42,7 +42,7 @@ export async function generateMetadata({
   const t = await getDictionary(lang);
   return {
     metadataBase: new URL(siteUrl),
-    title: { default: t.meta.title, template: "%s | SEFIK" },
+    title: { default: t.meta.title, template: "%s | BSHM" },
     description: t.meta.description,
     alternates: {
       canonical: `/${lang}`,
@@ -54,7 +54,7 @@ export async function generateMetadata({
     openGraph: {
       title: t.meta.title,
       description: t.meta.description,
-      siteName: "SEFIK",
+      siteName: "BSHM",
       type: "website",
       locale: lang,
     },

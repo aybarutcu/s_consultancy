@@ -18,10 +18,10 @@ const common = {
   className: "absolute inset-0 h-full w-full",
 } as const;
 
-const HH = "#8D9AAA"; // stone silhouette (opaque tint of navy on paper)
-const DEEP = "#B9C2CD"; // shaded interior
-const LIGHT = "#DDE1E6"; // light seen through the passages
-const PAPER = "#FAF7F2";
+const HH = "#8F99AF"; // stone silhouette (opaque tint of navy on paper)
+const DEEP = "#BAC0CD"; // shaded interior
+const LIGHT = "#E1E4EB"; // light seen through the passages
+const PAPER = "#FFFFFF";
 
 type LayerProps = {
   n: number;
@@ -75,7 +75,7 @@ export function LandscapeScene({
   variant?: "hero" | "footer";
 }) {
   const hero = variant === "hero";
-  const ground = hero ? "#FAF7F2" : "#F1ECE2";
+  const ground = hero ? "#FFFFFF" : "#F1F3F8";
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -114,7 +114,7 @@ export function LandscapeScene({
       }`}
       style={
         hero
-          ? { background: "linear-gradient(to top, #F5DFCF 0%, #FAF7F2 62%)" }
+          ? { background: "linear-gradient(to top, #FCE9E6 0%, #FFFFFF 62%)" }
           : undefined
       }
     >
@@ -123,10 +123,10 @@ export function LandscapeScene({
         <g className={hero ? "sunrise" : undefined}>
           <g className={hero ? "rings" : undefined}>
             {[120, 160, 200].map((r) => (
-              <circle key={r} cx="1130" cy="140" r={r} fill="none" stroke="#D9C7A3" strokeWidth="1.2" />
+              <circle key={r} cx="1130" cy="140" r={r} fill="none" stroke="#D6DBE6" strokeWidth="1.2" />
             ))}
           </g>
-          <circle cx="1130" cy="140" r="82" fill="#A53A33" />
+          <circle cx="1130" cy="140" r="82" fill="#E6321C" />
         </g>
         {hero && (
           <g fill="#FFFFFF" fillOpacity="0.8">
@@ -153,18 +153,18 @@ export function LandscapeScene({
       <Layer n={2} fx={16} fy={5} scroll={!hero}>
         <path
           d="M690 300 C800 292 890 215 975 148 L1006 134 L1054 134 L1085 148 C1170 215 1260 292 1390 300 Z"
-          fill="#D3D8DD"
+          fill="#D5D9E1"
         />
         <path
           d="M957 164 L975 148 L1006 134 L1054 134 L1085 148 L1103 164 L1082 160 L1066 172 L1046 158 L1030 174 L1012 158 L995 170 L978 160 Z"
-          fill="#F4F2EE"
+          fill="#F6F7FA"
         />
       </Layer>
 
       {/* 3 — Berlin: Brandenburg Gate, pavilions, distant TV tower */}
       <Layer n={3} fx={28} fy={8} scroll={!hero}>
         {/* Fernsehturm, further away → lighter */}
-        <g fill="#B4BDC8" transform="translate(40 0)">
+        <g fill="#B5BBCA" transform="translate(40 0)">
           <polygon points="86,300 89,170 93,170 96,300" />
           <circle cx="91" cy="162" r="13" />
           <rect x="89.8" y="110" width="2.4" height="50" />
@@ -242,7 +242,7 @@ export function LandscapeScene({
 
       {/* 4 — water lines */}
       <Layer n={4} fx={38} fy={10} scroll={!hero}>
-        <g stroke="#16283E" strokeOpacity="0.16" strokeWidth="1.5" fill="none">
+        <g stroke="#071D4E" strokeOpacity="0.16" strokeWidth="1.5" fill="none">
           <path d="M660 262 Q750 256 840 262 T1020 262 T1200 262 T1380 262 T1560 262" />
           <path d="M700 274 Q820 268 940 274 T1180 274 T1420 274 T1660 274" />
         </g>
@@ -250,7 +250,7 @@ export function LandscapeScene({
 
       {/* 5 — foreground ground (same colour as footer) + torii */}
       <Layer n={5} fx={52} fy={0} scroll={!hero}>
-        <g fill="#A53A33">
+        <g fill="#E6321C">
           <rect x="1196" y="226" width="7" height="64" />
           <rect x="1236" y="226" width="7" height="64" />
           <rect x="1190" y="240" width="58" height="6" />

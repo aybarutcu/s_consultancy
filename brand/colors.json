@@ -1,10 +1,76 @@
 {
-  "navy":      { "hex": "#16283E", "rgb": [22, 40, 62],   "use": "Text, headings, logo arc, dark sections" },
-  "navySoft":  { "hex": "#2A3F58", "rgb": [42, 63, 88],   "use": "Secondary text on light, hover states" },
-  "shu":       { "hex": "#A53A33", "rgb": [165, 58, 51],  "use": "Accent: sun disc, CTAs, section labels (use sparingly)" },
-  "shuDeep":   { "hex": "#8B2E28", "rgb": [139, 46, 40],  "use": "CTA hover, error text" },
-  "gold":      { "hex": "#D9C7A3", "rgb": [217, 199, 163],"use": "Hairlines, borders, accents on navy" },
-  "paper":     { "hex": "#FAF7F2", "rgb": [250, 247, 242],"use": "Page background" },
-  "paperDeep": { "hex": "#F1ECE2", "rgb": [241, 236, 226],"use": "Alternate section background, chips" },
-  "mute":      { "hex": "#5B6573", "rgb": [91, 101, 115], "use": "Body copy on light backgrounds" }
+  "navy": {
+    "hex": "#071D4E",
+    "rgb": [
+      7,
+      29,
+      78
+    ],
+    "use": "Midnight Navy — trust, expertise, stability. Text, headings, logo, dark sections"
+  },
+  "red": {
+    "hex": "#E6321C",
+    "rgb": [
+      230,
+      50,
+      28
+    ],
+    "use": "Vermilion Red — energy, innovation, ambition. Logo, sun disc, CTAs, accents"
+  },
+  "white": {
+    "hex": "#FFFFFF",
+    "rgb": [
+      255,
+      255,
+      255
+    ],
+    "use": "Pure White — clarity and simplicity. Page background"
+  },
+  "supporting": {
+    "navySoft": {
+      "hex": "#2B3F6E",
+      "rgb": [
+        43,
+        63,
+        110
+      ],
+      "use": "Hover states, secondary navy"
+    },
+    "redDeep": {
+      "hex": "#C42A15",
+      "rgb": [
+        196,
+        42,
+        21
+      ],
+      "use": "Small red text on white (≈5:1 contrast), CTA hover, errors"
+    },
+    "line": {
+      "hex": "#D6DBE6",
+      "rgb": [
+        214,
+        219,
+        230
+      ],
+      "use": "Hairlines, borders"
+    },
+    "tint": {
+      "hex": "#F1F3F8",
+      "rgb": [
+        241,
+        243,
+        248
+      ],
+      "use": "Alternate section background"
+    },
+    "mute": {
+      "hex": "#55607A",
+      "rgb": [
+        85,
+        96,
+        122
+      ],
+      "use": "Body copy on white"
+    }
+  }
 }

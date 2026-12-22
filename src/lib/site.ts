@@ -5,4 +5,4 @@ export const siteUrl =
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : "http://localhost:3000");
 
-export const pdfPath = "/downloads/SEFIK_Corporate_Capability_Statement.pdf";
+export const pdfPath = "/downloads/BSHM_Corporate_Capability_Statement.pdf";

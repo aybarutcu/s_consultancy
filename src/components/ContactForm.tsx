@@ -7,7 +7,7 @@ import type { Locale } from "@/lib/i18n";
 type Status = "idle" | "sending" | "success" | "error";
 
 const field =
-  "w-full rounded-lg border border-gold bg-white px-4 py-3 text-base text-navy outline-none transition focus:border-shu focus:ring-2 focus:ring-shu/20";
+  "w-full rounded-lg border border-line bg-white px-4 py-3 text-base text-navy outline-none transition focus:border-shu focus:ring-2 focus:ring-shu/20";
 
 export function ContactForm({
   lang,

@@ -29,8 +29,8 @@ export function Footer({ lang, t }: { lang: Locale; t: Dict }) {
               </a>
             </nav>
           </div>
-          <p className="mt-10 border-t border-gold/70 pt-6 text-xs text-mute">
-            © 2026 SEFIK. {t.footer.rights}
+          <p className="mt-10 border-t border-line/70 pt-6 text-xs text-mute">
+            © 2026 BSHM. {t.footer.rights}
           </p>
         </div>
       </div>

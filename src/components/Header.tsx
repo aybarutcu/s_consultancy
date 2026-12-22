@@ -13,9 +13,9 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-gold/70 bg-paper/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line/70 bg-paper/90 backdrop-blur">
       <div className="mx-auto flex max-w-page items-center justify-between gap-6 px-6 py-3">
-        <Link href={`/${lang}`} aria-label="SEFIK">
+        <Link href={`/${lang}`} aria-label="BSHM">
           <Logo />
         </Link>
 
@@ -42,10 +42,10 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
 
         {/* Mobile menu: no JS needed */}
         <details className="group relative lg:hidden">
-          <summary className="flex h-10 cursor-pointer list-none items-center rounded-full border border-gold px-4 text-sm font-medium marker:hidden [&::-webkit-details-marker]:hidden">
+          <summary className="flex h-10 cursor-pointer list-none items-center rounded-full border border-line px-4 text-sm font-medium marker:hidden [&::-webkit-details-marker]:hidden">
             {t.nav.menu}
           </summary>
-          <div className="absolute right-0 mt-3 w-72 space-y-4 rounded-2xl border border-gold bg-paper p-5 shadow-xl">
+          <div className="absolute right-0 mt-3 w-72 space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-xl">
             <nav className="flex flex-col gap-3 text-base font-medium">
               {links.map((l) => (
                 <a key={l.href} href={l.href}>
