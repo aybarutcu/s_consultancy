@@ -57,7 +57,9 @@ export async function generateMetadata({
       siteName: "BSHM",
       type: "website",
       locale: lang,
+      images: [{ url: `/og/${lang}.png`, width: 1200, height: 630, alt: t.meta.title }],
     },
+    twitter: { card: "summary_large_image" },
   };
 }
 
@@ -72,14 +74,50 @@ export default async function LangLayout({
   if (!isLocale(lang)) notFound();
   const t = await getDictionary(lang);
 
+  const organization = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "BSHM",
+    legalName: "FeyaTech UG (haftungsbeschränkt)",
+    url: `${siteUrl}/${lang}`,
+    logo: `${siteUrl}/logo.png`,
+    description: t.meta.description,
+    email: "info@bshm.eu",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Pestalozzistraße 25",
+      postalCode: "22305",
+      addressLocality: "Hamburg",
+      addressCountry: "DE",
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "customer service",
+      email: "info@bshm.eu",
+      availableLanguage: [...locales],
+    },
+  };
+
   return (
     <html
       lang={htmlLang[lang]}
       className={`${lato.variable} ${notoJp.variable}`}
     >
       <body className="flex min-h-screen flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organization).replace(/</g, "\\u003c"),
+          }}
+        />
+        <a
+          href="#main"
+          className="sr-only z-50 rounded-full bg-navy px-5 py-3 font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:px-5 focus:py-3"
+        >
+          {t.nav.skip}
+        </a>
         <Header lang={lang} t={t} />
-        <main className="flex-1">{children}</main>
+        <main id="main" tabIndex={-1} className="flex-1 outline-none">{children}</main>
         <Footer lang={lang} t={t} />
       </body>
     </html>

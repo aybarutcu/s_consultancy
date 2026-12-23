@@ -7,6 +7,7 @@ export const tr: Dict = {
       "Japon kuruluşlarını Avrupalı ortaklarla buluşturan; ortak Ar-Ge, teknoloji ortaklıkları ve dijital dönüşüm alanında Hamburg merkezli danışmanlık.",
   },
   nav: {
+    skip: "İçeriğe geç",
     services: "Hizmetler",
     process: "Yaklaşım",
     team: "Ekip",
@@ -22,7 +23,6 @@ export const tr: Dict = {
       "Japon kuruluşların Avrupalı ortaklar bulmasına, ortak Ar-Ge'yi yapılandırmasına ve sağlam proje yönetimi ve dijital uzmanlıkla hayata geçirmesine yardımcı olan Hamburg merkezli bir danışmanlık.",
     ctaPrimary: "Görüşme talep edin",
     ctaSecondary: "Yetkinlik belgesi (PDF, EN)",
-    status: "Kuruluş aşamasında bir danışmanlık girişimi",
     routeFrom: "Almanya",
     routeTo: "Japonya",
   },
@@ -51,6 +51,37 @@ export const tr: Dict = {
         title: "Dijital Dönüşüm",
         body: "Araştırma ve mühendislik kuruluşlarının dijitalleşmesi için pratik destek: dijital ihtiyaç analizi, teknoloji ortaklarının seçimi ve koordinasyonu, proje ve program yönetimi ve dijital çözümlerin günlük işleyişe yerleştirilmesi.",
         tags: ["Dijital strateji", "Proje yönetimi", "Teknoloji ortakları"],
+      },
+    ],
+  },
+  germany: {
+    label: "Yerinde destek",
+    title: "Almanya'da sahadaki ekibiniz",
+    intro: "Japon şirketleri için ziyaret öncesinde, sırasında ve sonrasında pratik destek.",
+    items: [
+      {
+        title: "İş gezileri ve toplantılar",
+        body: "Şirket ziyaretlerini planlıyor, randevuları ayarlıyor ve size yerinde eşlik ediyoruz.",
+      },
+      {
+        title: "Fuarlar",
+        body: "Fuar ziyaretinizi veya standınızı hazırlıyor, görüşmeleri ayarlıyor ve sonrasında bağlantıları takip ediyoruz.",
+      },
+      {
+        title: "Tedarikçi ve ortak ziyaretleri",
+        body: "Şirketleri sizin adınıza ziyaret ediyor, sonuçları açık ve düzenli biçimde raporluyoruz.",
+      },
+      {
+        title: "İletişim",
+        body: "Toplantılarda, e-postalarda ve teknik görüşmelerde dil ve iş kültürü farklarını aşmanıza yardımcı oluyoruz.",
+      },
+      {
+        title: "Yerel proje koordinasyonu",
+        body: "Almanya'daki muhatabınız olarak ortakları, terminleri ve yapılacak işleri takip ediyoruz.",
+      },
+      {
+        title: "Almanya'da kuruluş",
+        body: "Hazırlık sürecinde destek oluyor, sizi mali müşavirler, avukatlar ve resmî kurumlarla buluşturuyoruz.",
       },
     ],
   },
@@ -139,6 +170,8 @@ export const tr: Dict = {
       email: "E-posta",
       message: "Size nasıl yardımcı olabiliriz?",
       consent: "Bilgilerimin bu talebi yanıtlamak için kullanılmasını kabul ediyorum (gizlilik politikasına bakınız).",
+      // must appear word for word in `consent`; it becomes the link
+      consentLink: "gizlilik politikasına",
       send: "Mesajı gönder",
       sending: "Gönderiliyor…",
       success: "Teşekkürler — mesajınız gönderildi. En kısa sürede size döneceğiz.",
@@ -169,7 +202,7 @@ export const tr: Dict = {
       blocks: [
         { h: "1. Veri sorumlusu", p: "FeyaTech UG (haftungsbeschränkt), Pestalozzistraße 25, 22305 Hamburg, Almanya. Temsilci: Feyza Barutcu (Geschäftsführerin). E-posta: info@bshm.eu." },
         { h: "2. Barındırma", p: "Bu web sitesi Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, ABD) tarafından barındırılmaktadır. Sitenin sunulması ve güvenliği için sunucu günlük verileri (IP adresi, zaman, istenen sayfa) geçici olarak işlenir (GDPR md. 6/1-f). ABD'ye aktarımlar AB–ABD Veri Gizliliği Çerçevesi ve/veya standart sözleşme maddelerine dayanır." },
-        { h: "3. İletişim formu", p: "Bize mesaj gönderdiğinizde ad, kuruluş, e-posta adresi ve mesajınız yalnızca talebinizi yanıtlamak için kullanılır (GDPR md. 6/1-b ve f) ve hizmet sağlayıcımız Resend aracılığıyla e-posta ile bize iletilir. Yasal saklama yükümlülüğü yoksa veriler talep sonuçlandığında silinir." },
+        { h: "3. İletişim formu ve e-posta", p: "Bize mesaj gönderdiğinizde ad, kuruluş, e-posta adresi ve mesajınız yalnızca talebinizi yanıtlamak için kullanılır (GDPR md. 6/1-b ve f) ve hizmet sağlayıcımız Resend aracılığıyla, Zoho (Zoho Mail) tarafından barındırılan posta kutumuza e-posta ile iletilir. Bize doğrudan e-posta gönderdiğinizde de mesajınız burada işlenir. Bu sağlayıcılar verileri AB/AEA dışında, özellikle ABD'de işlediğinde aktarım standart sözleşme maddelerine dayanır. Yasal saklama yükümlülüğü yoksa veriler talep sonuçlandığında silinir." },
         { h: "4. Çerezler ve izleme", p: "Bu web sitesi izleme veya reklam amaçlı çerez kullanmaz ve analiz araçları içermez." },
         { h: "5. Haklarınız", p: "GDPR kapsamında erişim, düzeltme, silme, işlemeyi kısıtlama, veri taşınabilirliği ve itiraz haklarına ve verdiğiniz rızayı her zaman geri çekme hakkına sahipsiniz." },
         { h: "6. Denetim otoritesi", p: "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg, Almanya." },

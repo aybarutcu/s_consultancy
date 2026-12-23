@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "./Logo";
 import { LangSwitch } from "./LangSwitch";
+import { MobileMenu } from "./MobileMenu";
 import type { Locale } from "@/lib/i18n";
 import type { Dict } from "@/dictionaries/en";
 
@@ -34,17 +35,13 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
           <LangSwitch lang={lang} label={t.nav.language} />
           <a
             href={`/${lang}#contact`}
-            className="rounded-full bg-shu px-5 py-2 text-sm font-semibold text-white transition hover:bg-shu-deep"
+            className="rounded-full bg-shu-cta px-5 py-2 text-sm font-semibold text-white transition hover:bg-shu-deep"
           >
             {t.nav.cta}
           </a>
         </div>
 
-        {/* Mobile menu: no JS needed */}
-        <details className="group relative lg:hidden">
-          <summary className="flex h-10 cursor-pointer list-none items-center rounded-full border border-line px-4 text-sm font-medium marker:hidden [&::-webkit-details-marker]:hidden">
-            {t.nav.menu}
-          </summary>
+        <MobileMenu label={t.nav.menu}>
           <div className="absolute right-0 mt-3 w-72 space-y-4 rounded-2xl border border-line bg-paper p-5 shadow-xl">
             <nav className="flex flex-col gap-3 text-base font-medium">
               {links.map((l) => (
@@ -55,7 +52,7 @@ export function Header({ lang, t }: { lang: Locale; t: Dict }) {
             </nav>
             <LangSwitch lang={lang} label={t.nav.language} />
           </div>
-        </details>
+        </MobileMenu>
       </div>
     </header>
   );

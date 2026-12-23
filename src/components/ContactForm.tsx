@@ -7,7 +7,7 @@ import type { Locale } from "@/lib/i18n";
 type Status = "idle" | "sending" | "success" | "error";
 
 const field =
-  "w-full rounded-lg border border-line bg-white px-4 py-3 text-base text-navy outline-none transition focus:border-shu focus:ring-2 focus:ring-shu/20";
+  "w-full rounded-lg border border-field bg-white px-4 py-3 text-base text-navy outline-none transition focus:border-shu focus:ring-2 focus:ring-shu/20";
 
 export function ContactForm({
   lang,
@@ -18,6 +18,7 @@ export function ContactForm({
   t: Dict["contact"]["form"];
   privacyHref: string;
 }) {
+  const [consentBefore, consentAfter] = t.consent.split(t.consentLink);
   const [status, setStatus] = useState<Status>("idle");
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
@@ -71,17 +72,22 @@ export function ContactForm({
       <label className="flex items-start gap-3 text-sm text-mute">
         <input name="consent" type="checkbox" required className="mt-1 h-4 w-4 accent-shu" />
         <span>
-          {t.consent}{" "}
-          <a href={privacyHref} className="underline hover:text-shu">
-            →
+          {consentBefore}
+          <a
+            href={privacyHref}
+            target="_blank"
+            className="font-medium text-navy underline underline-offset-2 hover:text-shu-deep"
+          >
+            {t.consentLink}
           </a>
+          {consentAfter}
         </span>
       </label>
 
       <button
         type="submit"
         disabled={status === "sending"}
-        className="rounded-full bg-shu px-8 py-3 font-semibold text-white transition hover:bg-shu-deep disabled:opacity-60"
+        className="rounded-full bg-shu-cta px-8 py-3 font-semibold text-white transition hover:bg-shu-deep disabled:opacity-60"
       >
         {status === "sending" ? t.sending : t.send}
       </button>

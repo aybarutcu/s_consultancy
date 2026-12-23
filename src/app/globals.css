@@ -8,8 +8,10 @@
   --color-navy: #071d4e;
   --color-navy-soft: #2b3f6e;
   --color-shu: #e6321c; /* vermilion / hinomaru red */
+  --color-shu-cta: #db2e19; /* buttons: white text at 4.75:1 */
   --color-shu-deep: #c42a15;
   --color-line: #d6dbe6; /* hairline / borders */
+  --color-field: #8690a5; /* form field borders, 3.2:1 on white */
   --color-paper: #ffffff;
   --color-paper-deep: #f1f3f8;
   --color-mute: #55607a;
@@ -39,6 +41,19 @@ html[lang="ja"] body {
   line-break: strict;
   line-height: 1.9;
   letter-spacing: 0.02em;
+}
+/* Break headings between phrases, not inside words. h1 uses explicit \200B points. */
+html[lang="ja"] :is(h2, h3) {
+  word-break: auto-phrase;
+}
+html[lang="ja"] h1 {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 359px) {
+  html[lang="ja"] h1 {
+    font-size: 2.6rem;
+  }
 }
 html[lang="ja"] em,
 html[lang="ja"] i {

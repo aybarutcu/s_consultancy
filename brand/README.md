@@ -20,7 +20,7 @@ Primary (from the corporate palette sheet):
 - **Pure White** `#FFFFFF` — clarity and simplicity
 
 Supporting tones used by the website (derived from navy/red, defined in `src/app/globals.css`):
-`#2B3F6E` navy-soft, `#C42A15` red-deep (use for small red text — white on `#E6321C` is only ≈4.1:1),
+`#2B3F6E` navy-soft, `#C42A15` red-deep (small red text), `#DB2E19` red-cta (buttons with white text — white on `#E6321C` is only 4.3:1), `#8690A5` field (form borders),
 `#D6DBE6` hairlines, `#F1F3F8` tint, `#55607A` body-copy grey.
 
 ## Typography

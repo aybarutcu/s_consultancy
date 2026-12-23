@@ -71,6 +71,24 @@
         122
       ],
       "use": "Body copy on white"
+    },
+    "redCta": {
+      "hex": "#DB2E19",
+      "rgb": [
+        219,
+        46,
+        25
+      ],
+      "use": "Buttons with white text (4.75:1 contrast)"
+    },
+    "field": {
+      "hex": "#8690A5",
+      "rgb": [
+        134,
+        144,
+        165
+      ],
+      "use": "Form field borders (3.2:1 on white)"
     }
   }
 }

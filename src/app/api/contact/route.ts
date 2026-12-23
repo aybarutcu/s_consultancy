@@ -1,4 +1,5 @@
 import { Resend } from "resend";
+import { isRateLimited } from "@/lib/rate-limit";
 
 const clip = (v: unknown, max: number) =>
   typeof v === "string" ? v.trim().slice(0, max) : "";
@@ -28,6 +29,12 @@ export async function POST(request: Request) {
   ) {
     return Response.json({ ok: false }, { status: 422 });
   }
+
+  const ip =
+    request.headers.get("x-real-ip") ??
+    request.headers.get("x-forwarded-for")?.split(",")[0].trim() ??
+    "unknown";
+  if (isRateLimited(ip)) return Response.json({ ok: false }, { status: 429 });
 
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO || "info@bshm.eu";

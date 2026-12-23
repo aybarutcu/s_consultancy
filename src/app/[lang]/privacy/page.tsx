@@ -15,7 +15,7 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!isLocale(lang)) return {};
   const t = await getDictionary(lang);
-  return { title: t.legal.privacy.title, robots: { index: false } };
+  return { title: t.legal.privacy.title, alternates: { canonical: `/${lang}/privacy` }, robots: { index: false } };
 }
 
 export default async function Privacy({

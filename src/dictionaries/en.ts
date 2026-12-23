@@ -5,6 +5,7 @@ export const en = {
       "Hamburg-based advisory connecting Japanese organisations with European partners for collaborative R&D, technology partnerships and digital transformation.",
   },
   nav: {
+    skip: "Skip to content",
     services: "Services",
     process: "Approach",
     team: "Team",
@@ -20,7 +21,6 @@ export const en = {
       "A Hamburg-based advisory helping Japanese organisations find European partners, structure collaborative R&D and deliver it with solid project management and digital expertise.",
     ctaPrimary: "Request a conversation",
     ctaSecondary: "Capability statement (PDF, EN)",
-    status: "A consultancy initiative in development",
     routeFrom: "Germany",
     routeTo: "Japan",
   },
@@ -49,6 +49,37 @@ export const en = {
         title: "Digital Transformation",
         body: "Practical support for digitalising research and engineering organisations: assessing digital needs, selecting and coordinating technology partners, project and programme management, and bringing digital solutions into everyday operations.",
         tags: ["Digital strategy", "Project management", "Technology partners"],
+      },
+    ],
+  },
+  germany: {
+    label: "On the ground",
+    title: "Your team on the ground in Germany",
+    intro: "Practical support for Japanese companies, before, during and after your visit.",
+    items: [
+      {
+        title: "Business trips and meetings",
+        body: "We plan company visits, arrange appointments and accompany you on site.",
+      },
+      {
+        title: "Trade fairs",
+        body: "We prepare your visit or stand, set up meetings and follow up on contacts afterwards.",
+      },
+      {
+        title: "Supplier and partner visits",
+        body: "We visit companies on your behalf and report back in clear, structured form.",
+      },
+      {
+        title: "Communication",
+        body: "We bridge language and business culture in meetings, e-mails and technical discussions.",
+      },
+      {
+        title: "Local project coordination",
+        body: "We are your contact in Germany, keeping partners, deadlines and actions on track.",
+      },
+      {
+        title: "Setting up in Germany",
+        body: "We help you prepare and put you in touch with tax advisers, lawyers and authorities.",
       },
     ],
   },
@@ -137,6 +168,8 @@ export const en = {
       email: "E-mail",
       message: "How can we help?",
       consent: "I agree that my details are used to answer this enquiry (see privacy policy).",
+      // must appear word for word in `consent`; it becomes the link
+      consentLink: "privacy policy",
       send: "Send message",
       sending: "Sending…",
       success: "Thank you — your message has been sent. We will get back to you shortly.",
@@ -167,7 +200,7 @@ export const en = {
       blocks: [
         { h: "1. Controller", p: "FeyaTech UG (haftungsbeschränkt), Pestalozzistraße 25, 22305 Hamburg, Germany. Represented by Feyza Barutcu (Managing Director). E-mail: info@bshm.eu." },
         { h: "2. Hosting", p: "This website is hosted by Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, USA). Server log data (IP address, time, requested page) is processed temporarily to deliver and secure the site (Art. 6 (1)(f) GDPR). Transfers to the USA rely on the EU–US Data Privacy Framework and/or standard contractual clauses." },
-        { h: "3. Contact form", p: "If you send us a message, your name, organisation, e-mail address and message are used solely to answer your enquiry (Art. 6 (1)(b) and (f) GDPR) and are sent by e-mail via our provider Resend. Data is deleted once the enquiry is concluded, unless statutory retention applies." },
+        { h: "3. Contact form and e-mail", p: "If you send us a message, your name, organisation, e-mail address and message are used solely to answer your enquiry (Art. 6 (1)(b) and (f) GDPR) and are sent by e-mail via our provider Resend to our mailbox, which is hosted by Zoho (Zoho Mail). If you write to us by e-mail directly, your message is also processed there. Where these providers process data outside the EU/EEA, in particular in the USA, transfers rely on standard contractual clauses. Data is deleted once the enquiry is concluded, unless statutory retention applies." },
         { h: "4. Cookies and tracking", p: "This website does not use cookies for tracking or advertising and does not use analytics tools." },
         { h: "5. Your rights", p: "You have the right to access, rectification, erasure, restriction, data portability and objection under the GDPR, and to withdraw consent at any time." },
         { h: "6. Supervisory authority", p: "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg, Germany." },

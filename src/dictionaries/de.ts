@@ -7,6 +7,7 @@ export const de: Dict = {
       "Hamburger Beratung, die japanische Organisationen mit europäischen Partnern für gemeinsame F&E, Technologiepartnerschaften und digitale Transformation zusammenbringt.",
   },
   nav: {
+    skip: "Zum Inhalt springen",
     services: "Leistungen",
     process: "Vorgehen",
     team: "Team",
@@ -22,7 +23,6 @@ export const de: Dict = {
       "Eine Hamburger Beratung, die japanische Organisationen dabei unterstützt, europäische Partner zu finden, gemeinsame F&E zu strukturieren und mit solidem Projektmanagement und digitaler Expertise umzusetzen.",
     ctaPrimary: "Gespräch anfragen",
     ctaSecondary: "Capability Statement (PDF, EN)",
-    status: "Beratungsinitiative im Aufbau",
     routeFrom: "Deutschland",
     routeTo: "Japan",
   },
@@ -51,6 +51,37 @@ export const de: Dict = {
         title: "Digitale Transformation",
         body: "Praktische Unterstützung bei der Digitalisierung von Forschungs- und Engineering-Organisationen: Bedarfsanalyse, Auswahl und Koordination von Technologiepartnern, Projekt- und Programmmanagement sowie die Einführung digitaler Lösungen im Arbeitsalltag.",
         tags: ["Digitalstrategie", "Projektmanagement", "Technologiepartner"],
+      },
+    ],
+  },
+  germany: {
+    label: "Vor Ort",
+    title: "Ihr Team vor Ort in Deutschland",
+    intro: "Praktische Unterstützung für japanische Unternehmen – vor, während und nach Ihrem Besuch.",
+    items: [
+      {
+        title: "Geschäftsreisen und Termine",
+        body: "Wir planen Unternehmensbesuche, vereinbaren Termine und begleiten Sie vor Ort.",
+      },
+      {
+        title: "Messen",
+        body: "Wir bereiten Ihren Messebesuch oder Stand vor, organisieren Gespräche und fassen bei Kontakten nach.",
+      },
+      {
+        title: "Besuche bei Lieferanten und Partnern",
+        body: "Wir besuchen Unternehmen in Ihrem Auftrag und berichten Ihnen klar und strukturiert.",
+      },
+      {
+        title: "Kommunikation",
+        body: "Wir vermitteln zwischen Sprachen und Geschäftskulturen – in Meetings, E-Mails und Fachgesprächen.",
+      },
+      {
+        title: "Projektkoordination vor Ort",
+        body: "Wir sind Ihr Ansprechpartner in Deutschland und behalten Partner, Termine und Aufgaben im Blick.",
+      },
+      {
+        title: "Start in Deutschland",
+        body: "Wir unterstützen Sie bei der Vorbereitung und stellen Kontakte zu Steuerberatern, Rechtsanwälten und Behörden her.",
       },
     ],
   },
@@ -139,6 +170,8 @@ export const de: Dict = {
       email: "E-Mail",
       message: "Wie können wir helfen?",
       consent: "Ich willige ein, dass meine Angaben zur Beantwortung dieser Anfrage verwendet werden (siehe Datenschutzerklärung).",
+      // must appear word for word in `consent`; it becomes the link
+      consentLink: "Datenschutzerklärung",
       send: "Nachricht senden",
       sending: "Wird gesendet…",
       success: "Vielen Dank — Ihre Nachricht wurde gesendet. Wir melden uns in Kürze.",
@@ -169,7 +202,7 @@ export const de: Dict = {
       blocks: [
         { h: "1. Verantwortlicher", p: "FeyaTech UG (haftungsbeschränkt), Pestalozzistraße 25, 22305 Hamburg. Vertreten durch Feyza Barutcu (Geschäftsführerin). E-Mail: info@bshm.eu." },
         { h: "2. Hosting", p: "Diese Website wird von Vercel Inc. (440 N Barranca Ave #4133, Covina, CA 91723, USA) gehostet. Zur Auslieferung und Absicherung der Seite werden Server-Logdaten (IP-Adresse, Zeitpunkt, abgerufene Seite) vorübergehend verarbeitet (Art. 6 Abs. 1 lit. f DSGVO). Übermittlungen in die USA stützen sich auf das EU-US Data Privacy Framework und/oder Standardvertragsklauseln." },
-        { h: "3. Kontaktformular", p: "Wenn Sie uns eine Nachricht senden, werden Name, Organisation, E-Mail-Adresse und Nachricht ausschließlich zur Beantwortung Ihrer Anfrage verwendet (Art. 6 Abs. 1 lit. b und f DSGVO) und über unseren Dienstleister Resend per E-Mail an uns übermittelt. Die Daten werden nach Abschluss der Anfrage gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten bestehen." },
+        { h: "3. Kontaktformular und E-Mail", p: "Wenn Sie uns eine Nachricht senden, werden Name, Organisation, E-Mail-Adresse und Nachricht ausschließlich zur Beantwortung Ihrer Anfrage verwendet (Art. 6 Abs. 1 lit. b und f DSGVO) und über unseren Dienstleister Resend per E-Mail an unser Postfach übermittelt, das bei Zoho (Zoho Mail) gehostet wird. Wenn Sie uns direkt per E-Mail schreiben, wird Ihre Nachricht ebenfalls dort verarbeitet. Soweit diese Dienstleister Daten außerhalb der EU/des EWR verarbeiten, insbesondere in den USA, erfolgt die Übermittlung auf Grundlage von Standardvertragsklauseln. Die Daten werden nach Abschluss der Anfrage gelöscht, sofern keine gesetzlichen Aufbewahrungspflichten bestehen." },
         { h: "4. Cookies und Tracking", p: "Diese Website verwendet keine Cookies zu Tracking- oder Werbezwecken und setzt keine Analysewerkzeuge ein." },
         { h: "5. Ihre Rechte", p: "Sie haben nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, erteilte Einwilligungen jederzeit zu widerrufen." },
         { h: "6. Aufsichtsbehörde", p: "Der Hamburgische Beauftragte für Datenschutz und Informationsfreiheit, Ludwig-Erhard-Str. 22, 20459 Hamburg." },

@@ -4,7 +4,7 @@ import { HeroCountries } from "@/components/HeroCountries";
 import { Monogram } from "@/components/Logo";
 import { ContactForm } from "@/components/ContactForm";
 import { getDictionary, isLocale } from "@/lib/i18n";
-import { pdfPath } from "@/lib/site";
+import { pdfPath, showGermanySection } from "@/lib/site";
 
 function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
@@ -41,7 +41,7 @@ export default async function Home({
           <div className="rise rise-3 mt-8 flex flex-wrap items-center gap-4">
             <a
               href="#contact"
-              className="rounded-full bg-shu px-7 py-3.5 font-semibold text-white transition hover:bg-shu-deep"
+              className="rounded-full bg-shu-cta px-7 py-3.5 font-semibold text-white transition hover:bg-shu-deep"
             >
               {t.hero.ctaPrimary}
             </a>
@@ -52,10 +52,6 @@ export default async function Home({
             >
               {t.hero.ctaSecondary} ↓
             </a>
-            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-paper-deep px-4 py-1.5 text-xs text-mute">
-              <span className="h-2 w-2 rounded-full bg-shu" />
-              {t.hero.status}
-            </p>
           </div>
         </div>
         {/* mobile: Germany ↔ Japan route; md and up: animated landscape */}
@@ -108,6 +104,27 @@ export default async function Home({
           </div>
         </div>
       </section>
+
+      {/* ON THE GROUND IN GERMANY */}
+      {showGermanySection && (
+        <section id="germany" className="border-t border-line/70">
+          <div className="mx-auto max-w-page px-6 py-20">
+            <SectionLabel>{t.germany.label}</SectionLabel>
+            <h2 className="max-w-2xl text-3xl font-black tracking-tight sm:text-4xl">
+              {t.germany.title}
+            </h2>
+            <p className="mt-4 max-w-2xl text-lg text-mute">{t.germany.intro}</p>
+            <ul className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+              {t.germany.items.map((s) => (
+                <li key={s.title} className="border-t-2 border-shu pt-5">
+                  <h3 className="text-lg font-bold leading-snug">{s.title}</h3>
+                  <p className="mt-2 leading-relaxed text-mute">{s.body}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* PROCESS */}
       <section id="process" className="bg-navy text-paper">

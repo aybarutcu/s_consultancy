@@ -15,7 +15,7 @@ export async function generateMetadata({
   const { lang } = await params;
   if (!isLocale(lang)) return {};
   const t = await getDictionary(lang);
-  return { title: t.legal.impressum.title, robots: { index: false } };
+  return { title: t.legal.impressum.title, alternates: { canonical: `/${lang}/impressum` }, robots: { index: false } };
 }
 
 export default async function Impressum({

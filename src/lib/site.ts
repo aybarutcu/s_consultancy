@@ -6,3 +6,6 @@ export const siteUrl =
     : "http://localhost:3000");
 
 export const pdfPath = "/downloads/BSHM_Corporate_Capability_Statement.pdf";
+
+/** "On the ground in Germany" section on the home page. Set to true to show it. */
+export const showGermanySection: boolean = false;
